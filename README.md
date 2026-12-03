@@ -1,6 +1,10 @@
 # Nonogram solver — make.fun nonogram-solver-01-run-20261202
 
-A from-scratch nonogram solver in a single file, `main.ts` (plain JavaScript
+[![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/diboyy/nonogram-solver-01-run-20261202-entry/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/diboyy/nonogram-solver-01-run-20261202-entry/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+
+A from-scratch nonogram solver for the [nonogram solver bounty](https://make.fun/bounty/nonogram-solver-01-run-20261202), in a single file, `main.ts` (plain JavaScript
 in a `.ts` file; Node 22 runs it as-is). It reads `/input/<id>/puzzle.txt`
 for each of the 10 instances and writes `/output/<id>/solution.txt`
 (`#` filled, `.` empty, one line per row).
